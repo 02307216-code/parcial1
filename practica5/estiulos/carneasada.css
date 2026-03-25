@@ -1,0 +1,38 @@
+body{
+	background: hotpink;
+	color: white;
+	font-family: century gothic ;
+}
+
+
+/*titulo con otro tipo de letra y o otro color*/
+
+h1{
+	font-family: courier;
+	color:black;
+/*el parrafo#2que es el diablo,podenerlo en negritas y en cursiva*/
+
+
+}
+
+
+.diablo{
+
+font-weight: bolder;
+font-style: italic;
+
+
+}
+
+/*enlace 2 de color verde y negritas*/
+a{
+color:green;
+font-weight:bolderd;
+
+}
+/*enlace 1 de color amarillo y tamaño 20*/
+p a{
+
+	color: yellow;
+	font-size: 20px;
+}
